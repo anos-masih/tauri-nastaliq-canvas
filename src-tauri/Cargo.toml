@@ -1,0 +1,9 @@
+[package]
+name = "tauri-nastaliq-canvas"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rustybuzz = "0.20.1"
+ttf-parser = "0.25"
+serde = { version = "1", features = ["derive"] }

@@ -10,5 +10,9 @@ This repository demonstrates how to bypass WebKitGTK entirely using a Canvas-bas
 
 This results in perfect, InPage-like Nastaliq rendering on Linux.
 
-## How to use
-Copy `shaper.rs` into your Tauri `src-tauri/src/` folder and `CanvasEditor.tsx` into your React `src/components/` folder. Add `rustybuzz` and `ttf-parser` to your `Cargo.toml`.
+## Requirements
+Add these to your Tauri `src-tauri/Cargo.toml`:
+```toml
+rustybuzz = "0.20.1"
+ttf-parser = "0.25"
+serde = { version = "1", features = ["derive"] }
